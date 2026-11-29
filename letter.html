@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tooth Fairy's letter · Toother</title>
+<meta name="description" content="A letter from the Tooth Fairy, ready in a minute. For grown-up helpers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="letterpage">
+<svg class="sprite" aria-hidden="true">
+  <symbol id="tooth" viewBox="0 0 24 24"><path d="M7 3C4.5 3 3 5 3 8c0 2.500.9 4.200 1.400 6.500C5 17.500 5.300 21 7 21c1.600 0 1.700-5 3-5h4c1.300 0 1.400 5 3 5 1.700 0 2-3.500 2.600-6.500C20.100 12.200 21 10.500 21 8c0-3-1.500-5-4-5-2 0-3 1-5 1S9 3 7 3z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2l2.600 6.300 6.800.5-5.200 4.400 1.700 6.600L12 16.200 6.100 19.800l1.700-6.600L2.600 8.800l6.800-.5z"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></symbol>
+</svg>
+<div class="lwrap" data-letter>
+  <nav class="nav" style="padding-top:0"><a class="brand" href="index.html" style="font-size:28px"><svg class="ic"><use href="#tooth"/></svg>Toother</a></nav>
+  <div class="lhead"><img src="img/letter-desk.jpg" alt=""><div class="shade" style="background:linear-gradient(transparent,rgba(8,16,40,.9))"></div><h1 class="script gold">The Tooth Fairy's letter</h1></div>
+  <p class="small mt">For grown-up helpers of the Tooth Fairy. Free.</p>
+
+  <p class="mt" style="font-weight:800">Where is the tooth?</p>
+  <div class="lopts">
+    <button type="button" data-opt="out" aria-pressed="true"><svg class="ic"><use href="#star"/></svg>It's out!</button>
+    <button type="button" data-opt="wiggly" aria-pressed="false"><svg class="ic"><use href="#tooth"/></svg>Wiggly</button>
+    <button type="button" data-opt="notyet" aria-pressed="false"><svg class="ic"><use href="#moon"/></svg>Not yet</button>
+  </div>
+
+  <div class="lpanel" data-panel="out">
+    <label class="small mt" style="display:block;font-weight:800;margin-top:20px">Child's first name (stays on this page)
+      <input class="field" data-name-in placeholder="First name" style="margin-top:6px" autocomplete="off"></label>
+    <div class="letter">
+      Dear <span data-name-out>friend</span>,<br>
+      I found your tooth just where you left it, and it was shining. Thank you for looking after it so well.<br>
+      Keep brushing, keep smiling, and I will see you next time.
+      <div class="sig">The Tooth Fairy</div>
+    </div>
+    <p class="tiny mt" style="color:var(--pale)">[Draft wording. The final letter matches the printed lead-magnet PDF and comes in fairy, mouse and "our own way" versions.]</p>
+    <div class="btns mt"><button class="btn" type="button" data-print>Print it</button><button class="btn ghost" type="button" data-hand>Copy it by hand</button></div>
+    <form class="parch signup mt2" data-signup>
+      <label for="l-email">Send me a copy for the morning</label>
+      <input id="l-email" type="email" required placeholder="you@example.com" autocomplete="email">
+      <button class="btn teal" type="submit">Email it to me</button>
+      <small>You already have the letter. This is only if you'd like it in your inbox, and news of the next book.</small>
+      <span class="form-msg" role="status"></span>
+    </form>
+  </div>
+
+  <div class="lpanel" data-panel="wiggly" hidden>
+    <div class="parch mt2"><h2 class="script h3">Be ready when it goes</h2>
+      <ul class="teeth mt"><li>Choose where the tooth will wait: pillow, glass of water, a small box.</li><li>Have one coin or small gift put by.</li><li>Keep this page open. The letter takes a minute.</li><li>If the tooth gets lost or swallowed, the Tooth Fairy accepts a note instead.</li></ul>
+      <p class="small mt">Worried about a tooth that won't budge? Ask your dentist.</p></div>
+  </div>
+
+  <div class="lpanel" data-panel="notyet" hidden>
+    <div class="parch mt2"><h2 class="script h3">For the one who's still waiting</h2>
+      <p class="verse mt">The teeth that wait longest glow brightest — it's true!</p>
+      <p class="mt">First teeth come out any time from about five to seven, and later is as normal as earlier. [To be checked by our dental advisor.] The book is about exactly this wait.</p>
+      <div class="btns mt"><a class="btn teal" href="index.html#wait">Meet Liam, the very last wiggler</a></div></div>
+  </div>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

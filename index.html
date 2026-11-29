@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toother: The First Tooth Shines Brightest</title>
+<meta name="description" content="A bedtime story about Liam, the last kid in his class to lose a tooth, and Leora, a rookie tooth fairy on her very first night. Ages 3 to 7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="tooth" viewBox="0 0 24 24"><path d="M7 3C4.5 3 3 5 3 8c0 2.500.9 4.200 1.400 6.500C5 17.500 5.300 21 7 21c1.600 0 1.700-5 3-5h4c1.300 0 1.400 5 3 5 1.700 0 2-3.500 2.600-6.500C20.100 12.200 21 10.500 21 8c0-3-1.500-5-4-5-2 0-3 1-5 1S9 3 7 3z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2l2.600 6.300 6.800.5-5.200 4.400 1.700 6.600L12 16.200 6.100 19.800l1.700-6.600L2.600 8.800l6.800-.5z"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></symbol>
+  <symbol id="coin" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 3.500a6.500 6.500 0 1 1 0 13 6.500 6.500 0 0 1 0-13zm0 2.500l1.200 2.800 3 .2-2.300 2 .7 3-2.600-1.600L9.400 16l.7-3-2.300-2 3-.2z"/></symbol>
+  <symbol id="wing" viewBox="0 0 24 24"><path d="M3 20c0-9 6-16 18-17-1 5-3 8-6 9.500 2 .2 3.500 0 5-.500-2 5-7 8-17 8z"/></symbol>
+  <symbol id="mouse" viewBox="0 0 24 24"><path d="M6 3a4 4 0 0 0-2.300 7.300A8.500 8.500 0 0 0 3.500 12c0 4.400 3.800 8 8.500 8s8.500-3.600 8.500-8c0-.600-.100-1.200-.200-1.700A4 4 0 1 0 15 5.100a9 9 0 0 0-6 0A4 4 0 0 0 6 3zm3 8a1.200 1.200 0 1 1 0 2.400A1.200 1.200 0 0 1 9 11zm6 0a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400zm-3 3.500l1.200 1.500h-2.400z"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M3 5c3-1.500 6-1.500 8.500 0v15C9 18.500 6 18.500 3 20zm18 0c-3-1.500-6-1.500-8.500 0v15c2.500-1.500 5.500-1.500 8.500 0z"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C5 15.500 2 12 2 8.500A4.500 4.500 0 0 1 12 6a4.500 4.500 0 0 1 10 2.500C22 12 19 15.500 12 21z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v4h-2zm0 18h2v4h-2zM1 11h4v2H1zm18 0h4v2h-4zM4.200 5.600l1.400-1.400 2.800 2.800-1.400 1.400zm11.400 11.400l1.400-1.400 2.800 2.800-1.400 1.400zM4.200 18.400l2.800-2.800 1.400 1.400-2.800 2.800zM15.600 7l2.800-2.800 1.400 1.400L17 8.400z"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M12 3l9 8h-2.500v9h-5v-6h-3v6h-5v-9H3z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M5 8l7 8 7-8z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2.500 2l7.500 6 7.500-6zM4 9v8h16V9l-8 6.300z"/></symbol>
+  <symbol id="brush" viewBox="0 0 24 24"><path d="M3 4h12v3H3zm0 4h1.500v3H3zm3 0h1.500v3H6zm3 0h1.500v3H9zm3 0h1.500v3H12zM16 4.500h2.500L21 20h-3z"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.400 9-8 11-4.600-2-8-6-8-11V5zm-1.300 13.500l6-6-1.500-1.500-4.500 4.500-2-2L7.200 12z"/></symbol>
+</svg>
+<div class="progress" aria-hidden="true"></div>
+
+<!-- SCENE 1: the first flight -->
+<header class="scene hero" id="top" data-scroll>
+  <img class="bg" src="img/hero-flight.jpg" alt="Leora the tooth fairy flies over the rooftops at night, trailing gold stardust">
+  <div class="shade"></div>
+  <div class="stars" data-n="34" data-top="60"></div>
+  <p class="notice">Book 1 is finished and on its way to print. Sign up to hear the day it's out.</p>
+  <nav class="in nav" aria-label="Main">
+    <a class="brand" href="#top"><svg class="ic"><use href="#tooth"/></svg>Toother</a>
+    <a href="#inside">The story</a>
+    <a href="#leora">Meet them</a>
+    <a href="#tonight">The letter</a>
+    <a href="#app">The app</a>
+    <a href="for-dentists.html">For dentists</a>
+    <a class="btn" href="letter.html">Get the letter</a>
+  </nav>
+  <div class="in hero-body">
+    <div class="hero-copy">
+      <span class="eyebrow rv"><svg class="ic"><use href="#star"/></svg>The First Tooth Shines Brightest · Ages 3 to 7</span>
+      <h1 class="script h1 gold rv mt" style="--d:.1s">Two firsts. One unforgettable night.</h1>
+      <p class="lede rv" style="--d:.25s">Liam is the last kid in his class to lose a tooth. Leora is a rookie tooth fairy who has never collected one. Tonight, they both get their first.</p>
+      <div class="btns rv" style="--d:.4s">
+        <a class="btn" href="letter.html"><svg class="ic"><use href="#mail"/></svg>Free Tooth Fairy letter</a>
+        <a class="btn ghost" href="#inside">Look inside the book</a>
+      </div>
+    </div>
+    <form class="parch signup rv pop" style="--d:.55s" data-signup>
+      <label for="hero-email">Tell me when it's out</label>
+      <input id="hero-email" type="email" required placeholder="you@example.com" autocomplete="email">
+      <button class="btn teal" type="submit">Keep me posted</button>
+      <small>For grown-up helpers of the Tooth Fairy. One email when the book is out, and news of the next one.</small>
+      <span class="form-msg" role="status"></span>
+    </form>
+  </div>
+  <a class="cue" href="#wait">ONCE UPON A WIGGLE<br><svg class="ic"><use href="#down"/></svg></a>
+</header>
+
+<main>
+<!-- SCENE 2: the wait -->
+<section class="scene on-night" id="wait" style="--prev:var(--deep);overflow:hidden" data-scroll>
+  <img class="bg par" src="img/scene-waiting.jpg" loading="lazy" alt="Liam stands on a stool at the bathroom mirror, checking for a wiggly tooth" style="object-position:80% 40%">
+  <div class="shade"></div>
+  <div class="in">
+    <div style="max-width:620px">
+      <span class="eyebrow rv"><svg class="ic"><use href="#tooth"/></svg>Still stuck</span>
+      <h2 class="script h2 gold rv mt" style="--d:.1s">For every kid still waiting for that first wiggle.</h2>
+      <p class="verse rv mt" style="--d:.2s">“Still stuck!” he would huff, with a gap-less frown.<br>“I'm the very last wiggler in all of the town!”</p>
+      <p class="lede rv mt" style="--d:.3s">Every gap in the class has a story. Liam has none. This is the book for the child who is waiting, and for the night the wait is over.</p>
+    </div>
+    <div class="trio mt3">
+      <div class="parch rv"><h3><svg class="ic"><use href="#star"/></svg>A first worth waiting for</h3><p>The last child in the class gets the brightest night. Waiting stops being the sad part.</p></div>
+      <div class="parch rv" style="--d:.12s"><h3><svg class="ic"><use href="#heart"/></svg>Your dentist is in the story</h3><p>A kind checkup with Dr. Danny plants the secret that carries the whole book.</p></div>
+      <div class="parch rv" style="--d:.24s"><h3><svg class="ic"><use href="#mouse"/></svg>Every tradition is welcome</h3><p>A fairy or a mouse. A coin or a gift. The story honours both, and the back pages tell where each comes from.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 3: look inside -->
+<section class="scene on-deep" id="inside" style="--prev:var(--night)">
+  <div class="stars" data-n="26"></div>
+  <div class="in center">
+    <span class="eyebrow rv"><svg class="ic"><use href="#book"/></svg>Look inside</span>
+    <h2 class="script h2 gold rv mt" style="--d:.1s">A rhyme to read. A glow to follow.</h2>
+    <p class="lede rv mt" style="--d:.2s">Fifty-four pages of painted night, read aloud in about seven minutes. Three of them are below.</p>
+    <div class="fan" data-scroll>
+      <figure><img class="pg" src="img/spread-pop.jpg" loading="lazy" alt="Spread: the tooth pops out at breakfast, then Liam tucks it under his pillow"><figcaption><strong>POP!</strong>The morning it finally happens.</figcaption></figure>
+      <figure><img class="pg" src="img/spread-portal.jpg" loading="lazy" alt="Spread: Pérez hands Leora the old pouch, and she flies through the portal"><figcaption><strong>The pouch and the portal</strong>A mouse who knows the way.</figcaption></figure>
+      <figure><img class="pg" src="img/spread-swap.jpg" loading="lazy" alt="Spread: Leora makes the swap at Liam's bedside"><figcaption><strong>The Swap</strong>A tooth for a coin and a note.</figcaption></figure>
+    </div>
+    <p class="refrain gold rv mt3">The teeth that wait longest glow brightest — it's true!<small>The refrain. It comes three times, in gold, and by the third your child is saying it with you.</small></p>
+    <div class="legend" style="text-align:left">
+      <div class="rv"><span class="s-verse">Each morning the classroom rang out with delight…</span><p><strong>Verse on parchment.</strong> Four-beat rhyme, easy to read aloud when you're tired.</p></div>
+      <div class="rv" style="--d:.1s"><span class="script gold" style="font-size:26px">glow brightest</span><p><strong>The gold refrain.</strong> One line, three times, never changed.</p></div>
+      <div class="rv" style="--d:.2s"><span class="s-note">Dear Liam, your first tooth shone brighter than bright…</span><p><strong>The fairy's note.</strong> The one your own note can echo.</p></div>
+      <div class="rv" style="--d:.3s"><span style="font-size:34px;color:var(--gold)"><svg class="ic"><use href="#mouse"/></svg> <svg class="ic"><use href="#wing"/></svg></span><p><strong>Two traditions.</strong> "Who comes for your tooth?" at the back, for grown-ups to read with children.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 4: Leora -->
+<section class="scene on-night meet" id="leora" style="--prev:var(--deep)">
+  <div class="stars" data-n="18"></div>
+  <div class="in">
+    <div class="portrait rv from-l"><div class="halo"></div><img class="main" src="img/char-leora.jpg" loading="lazy" alt="Leora Brightfloss, a young tooth fairy in a teal dress with shimmering wings"><span class="nameplate">Leora Brightfloss</span></div>
+    <div class="card">
+      <span class="ribbon gold-r rv">Meet the fairy</span>
+      <h2 class="script gold rv mt" style="--d:.1s">Leora</h2>
+      <p class="role rv" style="--d:.15s">Rookie tooth fairy · First night on the job</p>
+      <p class="rv" style="--d:.2s">She has practised her swoop and her spiral and spin. Her shelf is still empty. Her chart has no star. Then her pendant goes PING, and it's a first tooth, which is the hardest and the best kind.</p>
+      <ul class="teeth rv" style="--d:.3s">
+        <li><strong>She wears braces.</strong> Fairies look after their teeth too.</li>
+        <li><strong>Her freckles sparkle</strong> when she's proud, and when she's nervous.</li>
+        <li><strong>She wobbles.</strong> She worries she'll drop it. She goes anyway.</li>
+      </ul>
+      <div class="roundels rv" style="--d:.4s">
+        <div class="roundel"><img src="img/leora-d3.jpg" loading="lazy" alt="Leora smiling, showing her braces">Braces, always</div>
+        <div class="roundel"><img src="img/leora-d1.jpg" loading="lazy" alt="Close view of gold freckles on Leora's cheek">Gold freckles</div>
+        <div class="roundel"><img src="img/leora-d2.jpg" loading="lazy" alt="Close view of a shimmering wing">Dragonfly wings</div>
+      </div>
+      <div class="stat3 rv" style="--d:.5s"><div><b>0</b>teeth collected, until tonight</div><div><b>1</b>old pouch, borrowed</div><div><b>3</b>freckles that twinkle</div></div>
+      <blockquote class="quote rv" style="--d:.6s;margin-left:0">“My first proper tooth! My first proper flight!”<cite>Leora, spread 11</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 5: Liam -->
+<section class="scene on-deep meet flip" id="liam" style="--prev:var(--night)">
+  <div class="in">
+    <div class="portrait rv from-r"><div class="halo"></div><img class="main" src="img/char-liam.jpg" loading="lazy" alt="Liam, a boy of about six in striped pyjamas, cheering"><span class="nameplate">Liam</span></div>
+    <div class="card">
+      <span class="ribbon gold-r rv">Meet the kid</span>
+      <h2 class="script gold rv mt" style="--d:.1s">Liam</h2>
+      <p class="role rv" style="--d:.15s">Maple Street · The very last wiggler</p>
+      <p class="rv" style="--d:.2s">Everyone in his class has a gap and a story. Liam prods the left teeth and pushes on the right. Nothing. Then one Monday at breakfast, mid-crunch on his toast, something moves.</p>
+      <ul class="teeth rv" style="--d:.3s">
+        <li><strong>He waited longest.</strong> That turns out to matter.</li>
+        <li><strong>Dinosaur slippers,</strong> green, non-negotiable.</li>
+        <li><strong>A chart with one sticker,</strong> which a certain fairy notices.</li>
+      </ul>
+      <div class="roundels rv" style="--d:.4s">
+        <div class="roundel"><img src="img/liam-d3.jpg" loading="lazy" alt="Liam's hopeful face">Still hoping</div>
+        <div class="roundel"><img src="img/liam-d2.jpg" loading="lazy" alt="A tiny tooth resting in an open hand">The tooth itself</div>
+        <div class="roundel"><img src="img/liam-d1.jpg" loading="lazy" alt="A green toy dinosaur">Bedtime dinosaur</div>
+      </div>
+      <blockquote class="quote rv" style="--d:.5s;margin-left:0">“IT'S OUT!” Liam beamed. “IT FINALLY CAME OUT!”<cite>Liam, spread 8</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 6: Pérez -->
+<section class="scene on-night meet" id="perez" style="--prev:var(--deep);background:#2A1B12">
+  <div class="in">
+    <div class="portrait rv from-l"><div class="halo"></div><img class="main" src="img/char-perez.jpg" loading="lazy" alt="El Ratón Pérez, an elderly mouse in a flat cap and a waistcoat covered in badges"><span class="nameplate">El Ratón Pérez</span></div>
+    <div class="card">
+      <span class="ribbon gold-r rv">Meet the mentor</span>
+      <h2 class="script gold rv mt" style="--d:.1s">Pérez</h2>
+      <p class="role rv" style="--d:.15s">The Roots, Dentalia · Tooth mouse of long standing</p>
+      <p class="rv" style="--d:.2s">In Spain and across Latin America, a mouse comes for your tooth. In Dentalia he keeps a candle-lit workshop, mends old pouches, and tells young fairies the one thing worth knowing. “Friends call me Pérez — it's quicker to say.”</p>
+      <ul class="teeth rv" style="--d:.3s">
+        <li><strong>A badge for every tradition</strong> he has worked beside, stitched on his waistcoat.</li>
+        <li><strong>His first route?</strong> A tabby ran off with his hat.</li>
+        <li><strong>His advice for cats:</strong> give one gentle blink.</li>
+      </ul>
+      <div class="roundels rv" style="--d:.4s">
+        <div class="roundel"><img src="img/perez-d3.jpg" loading="lazy" alt="Pérez smiling behind round spectacles">Spectacles and cap</div>
+        <div class="roundel"><img src="img/perez-d1.jpg" loading="lazy" alt="A navy waistcoat covered in small embroidered badges">The badge waistcoat</div>
+        <div class="roundel"><img src="img/perez-d2.jpg" loading="lazy" alt="A glass of water and a gold coin in open hands">Water glass, gold coin</div>
+      </div>
+      <blockquote class="quote rv" style="--d:.5s;margin-left:0">“A tooth left with love, and a gift left behind,<br>make the warmest, most wonderful glow you can find.”<cite>Pérez's motto, spread 13</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 7: supporting cast -->
+<section class="scene on-parch" style="--prev:#2A1B12">
+  <div class="in">
+    <div class="center"><div class="divider rv"><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#tooth"/></svg></div>
+    <h2 class="script h2 rv mt">And on Maple Street…</h2></div>
+    <div class="castrow">
+      <article class="rv"><img src="img/char-drdanny.jpg" loading="lazy" alt="Dr. Danny, a smiling dentist in a tie patterned with tiny teeth"><div><h3>Dr. Danny</h3><p>Counts twenty teeth, all on duty, and shares a secret about the ones that wait. <a href="for-dentists.html">Dentists: this could be you →</a></p></div></article>
+      <article class="rv" style="--d:.12s"><img src="img/char-flossie.jpg" loading="lazy" alt="A large orange tabby cat asleep in a basket of socks"><div><h3>The cat</h3><p>Enormous, orange, asleep in a basket of socks. To a fairy, a mountain with whiskers.</p></div></article>
+      <article class="rv" style="--d:.24s"><img src="img/char-mum.jpg" loading="lazy" alt="Liam's mum, laughing in the kitchen"><div><h3>Mum</h3><p>Lets out a shout when the tooth flies past her toast. Then helps find it.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 8: traditions -->
+<section class="scene on-night" id="traditions" style="--prev:var(--parch);overflow:hidden;padding-bottom:clamp(220px,27vw,380px)">
+  <img class="bg" src="img/scene-traditions.jpg" loading="lazy" alt="A pillow, a glass of water, a slipper and a little rooftop, each with a tiny tooth" style="object-position:50% 100%">
+  <div class="shade" style="background:linear-gradient(rgba(8,16,40,.96) 0%,rgba(8,16,40,.9) 55%,rgba(8,16,40,0) 82%)"></div>
+  <div class="in">
+    <div class="center">
+      <span class="eyebrow rv"><svg class="ic"><use href="#sun"/></svg>Around the world</span>
+      <h2 class="script h2 gold rv mt" style="--d:.1s">Who comes for your tooth?</h2>
+      <p class="lede rv mt" style="--d:.2s">Every family has its way. The book's back pages share a few, as they are practised today. None is better than another.</p>
+    </div>
+    <div class="trad">
+      <div class="parch rv"><svg class="ic"><use href="#wing"/></svg><span class="where">Canada, the US, the UK and more</span><h3>The Tooth Fairy</h3><p>A tooth under the pillow; a coin or a small gift by morning.</p></div>
+      <div class="parch rv" style="--d:.1s"><svg class="ic"><use href="#mouse"/></svg><span class="where">Spain and Latin America</span><h3>El Ratón Pérez</h3><p>A mouse collects the tooth, often from a glass of water or under the pillow.</p></div>
+      <div class="parch rv" style="--d:.2s"><svg class="ic"><use href="#mouse"/></svg><span class="where">France</span><h3>La Petite Souris</h3><p>The little mouse swaps the tooth for a coin or a sweet.</p></div>
+      <div class="parch rv" style="--d:.3s"><svg class="ic"><use href="#sun"/></svg><span class="where">Many countries</span><h3>To the roof, to the sun</h3><p>In some homes the tooth is thrown up high with a wish for a strong new one.</p></div>
+    </div>
+    <p class="center small mt2 rv">[The traditions shown here will be checked by our cultural consultant before the page goes live.]</p>
+  </div>
+</section>
+
+<!-- SCENE 9: tonight's the night -->
+<section class="scene on-parch" id="tonight" style="--prev:var(--night)">
+  <div class="in split">
+    <div class="rv from-l"><img class="framed" src="img/letter-desk.jpg" loading="lazy" alt="A tiny writing desk with a blank parchment letter, a quill and a gold coin"></div>
+    <div>
+      <span class="eyebrow rv"><svg class="ic"><use href="#mail"/></svg>For grown-up helpers of the Tooth Fairy</span>
+      <h2 class="script h2 rv mt" style="--d:.1s">Tonight's the night?</h2>
+      <p class="lede rv mt" style="--d:.2s">A letter in the Tooth Fairy's own hand, ready in a minute on your phone. Print it, or copy it out small. It's free.</p>
+      <div class="choices">
+        <a class="choice rv" href="letter.html"><strong><svg class="ic"><use href="#star"/></svg>It's out!</strong><span>The letter, right now. No printer needed.</span><em>Open the letter →</em></a>
+        <a class="choice rv" style="--d:.1s" href="letter.html"><strong><svg class="ic"><use href="#tooth"/></svg>It's wiggly</strong><span>A short list so you're ready when it goes.</span><em>Get ready →</em></a>
+        <a class="choice rv" style="--d:.2s" href="letter.html"><strong><svg class="ic"><use href="#moon"/></svg>Not yet</strong><span>What to say to a child who is still waiting.</span><em>Read this →</em></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 10: the tooth chart -->
+<section class="scene on-parch" id="chart" style="--prev:var(--parch);padding-top:20px">
+  <div class="in center">
+    <div class="divider rv"><svg class="ic"><use href="#tooth"/></svg></div>
+    <h2 class="script h2 rv mt">Twenty teeth, all on duty</h2>
+    <p class="lede rv mt" style="--d:.1s">Tap each tooth as it goes. The chart is kept on this device only.</p>
+    <div class="chart rv" style="--d:.2s" data-chart>
+      <div class="chart-count"><b data-count>0</b><span>of 20 with the Tooth Fairy</span></div>
+    </div>
+    <div class="btns mt2" style="justify-content:center"><button class="btn teal" type="button" data-print>Print the chart</button></div>
+  </div>
+</section>
+
+<!-- SCENE 11: the companion app -->
+<section class="scene on-night" id="app" style="--prev:var(--parch)">
+  <div class="stars" data-n="20"></div>
+  <div class="in">
+    <div class="center">
+      <span class="concept rv" style="color:var(--pale)">Concept screens · the app is not built yet</span>
+      <h2 class="script h2 gold rv mt" style="--d:.1s">The Toother app</h2>
+      <p class="lede rv mt" style="--d:.2s">One tooth journey, seen three ways. Children get the wonder, grown-ups get the controls, and the dentist's team sees only totals.</p>
+    </div>
+    <div class="devices">
+      <div class="device rv">
+        <div class="phone"><div class="screen kid">
+          <div class="sbar"><span class="script">My teeth</span><span><svg class="ic" style="color:var(--gold)"><use href="#star"/></svg> 3</span></div>
+          <div class="sbody">
+            <img class="aface" src="img/app-leora.jpg" alt="">
+            <p style="text-align:center;font-family:'Patrick Hand',cursive;font-size:18px">Three teeth shining, Liam!</p>
+            <div class="mini-teeth">
+              <svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic l"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg>
+              <svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic l"><use href="#tooth"/></svg><svg class="ic l"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg><svg class="ic"><use href="#tooth"/></svg>
+            </div>
+            <div class="acard"><b>Wobble watch</b>Bottom left is wiggly. Tell a grown-up when it goes!</div>
+            <div class="acard" style="display:flex;gap:10px;align-items:center"><svg class="ic" style="font-size:30px;color:var(--gold)"><use href="#brush"/></svg><div><b>Brushing Quest</b>Two minutes with Leora</div></div>
+            <div class="abtn">Start tonight's quest</div>
+          </div>
+          <div class="tabbar"><span class="on"><svg class="ic"><use href="#tooth"/></svg>Teeth</span><span><svg class="ic"><use href="#brush"/></svg>Quest</span><span><svg class="ic"><use href="#book"/></svg>Stories</span></div>
+        </div></div>
+        <h3>Kid Mode</h3>
+        <p>A glowing tooth map, a two-minute brushing quest and the story shelf. No links out, nothing to buy, nothing to type.</p>
+      </div>
+      <div class="device rv" style="--d:.15s">
+        <div class="phone"><div class="screen grown">
+          <div class="sbar"><span class="script">Log a tooth</span><span class="chipx on">Grown-up</span></div>
+          <div class="sbody">
+            <div class="afield">Which tooth? <b>Lower front, left</b></div>
+            <div class="afield">When? <b>Tonight</b></div>
+            <div class="afield">How did it happen? <b>Mid-crunch, on toast</b></div>
+            <b style="font-size:13px">Who visits your house?</b>
+            <div class="pillrow"><span class="chipx on">Tooth Fairy</span><span class="chipx">Ratón Pérez</span><span class="chipx">La Petite Souris</span><span class="chipx">Our own way</span></div>
+            <div class="acard"><b>Tonight's letter</b>Ready to print, or to copy by hand.</div>
+            <div class="acard" style="display:flex;gap:10px;align-items:center"><svg class="ic" style="font-size:26px;color:var(--teal)"><use href="#shield"/></svg><div><b>Your family's data</b>Export or delete, one tap</div></div>
+            <div class="abtn">Save and open the letter</div>
+          </div>
+          <div class="tabbar"><span class="on"><svg class="ic"><use href="#tooth"/></svg>Log</span><span><svg class="ic"><use href="#mail"/></svg>Letters</span><span><svg class="ic"><use href="#home"/></svg>My dentist</span><span><svg class="ic"><use href="#shield"/></svg>Privacy</span></div>
+        </div></div>
+        <h3>Grown-up Mode</h3>
+        <p>Behind a PIN. Log each tooth, choose your family's tradition, print the letter, and control every piece of data.</p>
+      </div>
+      <div class="device rv" style="--d:.3s;max-width:640px;grid-column:span 1">
+        <div class="browser">
+          <div class="bbar"><i></i><i></i><i></i><span>[domain]/practice</span></div>
+          <div class="bbody">
+            <div class="bside"><span class="script">Toother</span><span class="on"><svg class="ic"><use href="#home"/></svg>Overview</span><span><svg class="ic"><use href="#book"/></svg>Order books</span><span><svg class="ic"><use href="#star"/></svg>Practice code</span><span><svg class="ic"><use href="#shield"/></svg>Privacy</span></div>
+            <div class="bmain">
+              <b style="font-size:15px">Maple Street Family Dental</b>
+              <div class="tiles"><div class="tile"><b>[86]</b>families joined</div><div class="tile"><b>[24]</b>books given this month</div><div class="tile"><b>[9]</b>left in stock</div></div>
+              <div class="bars"><i style="--h:35%"></i><i style="--h:50%"></i><i style="--h:42%"></i><i style="--h:70%"></i><i style="--h:64%"></i><i style="--h:88%"></i></div>
+              <span class="tiny muted">First teeth celebrated, by month. Totals only: no child is ever listed.</span>
+            </div>
+          </div>
+        </div>
+        <h3>Practice Portal</h3>
+        <p>For the dentist's team: books given, families joined, stock to reorder. Never a child's name or record.</p>
+      </div>
+    </div>
+    <div class="btns mt2" style="justify-content:center"><a class="btn ghost" href="#top">Tell me when it's ready</a></div>
+  </div>
+</section>
+
+<!-- SCENE 12: from your dentist -->
+<section class="scene on-mint" id="dentist" style="--prev:var(--night);overflow:hidden">
+  <div class="in split">
+    <div>
+      <span class="eyebrow rv"><svg class="ic"><use href="#heart"/></svg>From your dentist</span>
+      <h2 class="script h2 rv mt" style="--d:.1s;color:var(--tie)">The dentist sees the wiggle before the pillow does.</h2>
+      <p class="lede rv mt" style="--d:.2s">Toother practices give the book at the first-lost-tooth visit, with your child's name and theirs inside the cover. Some even appear in the story.</p>
+      <div class="btns rv mt2" style="--d:.3s"><a class="btn tie" href="for-dentists.html">For dentists</a><a class="btn ghost" href="#top">Tell your dentist</a></div>
+    </div>
+    <div class="rv from-r" style="position:relative">
+      <img class="framed" style="border-color:#fff" src="img/scene-dentist-handover.jpg" loading="lazy" alt="Dr. Danny with Liam in the dental chair">
+      <div class="bookplate" style="position:absolute;right:-3%;bottom:-24%;max-width:270px;font-size:15px;padding:20px 20px 14px;rotate:3deg">This book belongs to <u>Liam</u>, who lost a first tooth and was very brave about it. Presented with a smile by <u>Dr. Danny</u>.<small>The teeth that wait longest glow brightest — it's true!</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 13: First Readers -->
+<section class="scene" id="readers" style="--prev:var(--mint);background:var(--plum);overflow:hidden;margin-top:0">
+  <img class="bg" src="img/first-readers.jpg" loading="lazy" alt="A parent reads a picture book to a child at bedtime" style="opacity:.55">
+  <div class="shade" style="background:linear-gradient(90deg,rgba(60,30,64,.96),rgba(60,30,64,.7) 55%,rgba(60,30,64,.2))"></div>
+  <div class="in" style="padding-top:40px">
+    <div style="max-width:640px">
+      <span class="ribbon rv" style="background:var(--gold);color:var(--ink)">First Readers · open now</span>
+      <h2 class="script h2 rv mt" style="--d:.1s">Three bedtimes. Tell us what happened.</h2>
+      <p class="lede rv mt" style="--d:.2s">Borrow a printed copy for a week, read it on three nights, and answer twelve short questions. Children aged 3 to 7.</p>
+      <div class="nights rv" style="--d:.3s">
+        <div><b>Night 1</b>Read it cold. Where did they drift?</div>
+        <div><b>Night 2</b>Don't offer it. Do they ask?</div>
+        <div><b>Night 3</b>Pause at the gold line. Do they say it?</div>
+      </div>
+      <div class="btns rv mt2" style="--d:.4s"><a class="btn" href="#top">Join First Readers</a></div>
+      <p class="small rv mt" style="--d:.5s">Parents sign up, never children. Readers are thanked by name in the next book, and children get an Official First Reader certificate.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 14: the series -->
+<section class="scene on-deep" id="book" style="--prev:var(--plum)">
+  <div class="stars" data-n="22"></div>
+  <div class="in">
+    <div class="split">
+      <div class="rv pop"><img class="cover" src="img/cover-front.jpg" loading="lazy" alt="Book cover: The First Tooth Shines Brightest, a Toother story, by Dan Flatt"></div>
+      <div>
+        <span class="eyebrow rv"><svg class="ic"><use href="#book"/></svg>Toother · Book 1</span>
+        <h2 class="script h2 gold rv mt" style="--d:.1s">The First Tooth Shines Brightest</h2>
+        <p class="rv mt" style="--d:.2s">Written by Dan Flatt, a Toronto dad whose own children's wobbly teeth started the whole thing. 54 pages, full colour, 8.5 inches square.</p>
+        <p class="verse rv mt" style="--d:.3s;color:var(--pale)">Next up: Leora and the Thirsty Mouse.</p>
+      </div>
+    </div>
+    <div class="ways">
+      <div class="rv"><h3>The letter</h3><p>For the night it happens. On your phone in a minute.</p><p class="price">Free</p></div>
+      <div class="rv" style="--d:.12s"><h3>The paperback</h3><p>The bedtime copy, online or from a Toother practice.</p><p class="price">US$14.99</p></div>
+      <div class="rv" style="--d:.24s"><h3>The keepsake hardcover</h3><p>Later, by pre-order, with a named bookplate.</p><p class="price">[PRICE]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 15: fair questions -->
+<section class="scene on-parch faq" id="questions" style="--prev:var(--deep)">
+  <div class="in narrow">
+    <div class="center"><h2 class="script h2 rv">Fair questions</h2></div>
+    <details class="rv mt2"><summary><svg class="ic"><use href="#down"/></svg>Is the fairy in this book my child's Tooth Fairy?</summary><p>That's for your family to say. Leora is one fairy on her first night. The story never tells a child who visits their own house, and neither will we.</p></details>
+    <details class="rv"><summary><svg class="ic"><use href="#down"/></svg>We do El Ratón Pérez at home. Is this book for us?</summary><p>Yes. Pérez is Leora's mentor and the wisest character in the book, and the back pages present his tradition beside the fairy's, as equals.</p></details>
+    <details class="rv"><summary><svg class="ic"><use href="#down"/></svg>Is the art made with AI?</summary><p>Yes. The illustrations are AI-assisted, directed and corrected page by page by the author. It says so on the copyright page and here. The words are his own.</p></details>
+    <details class="rv"><summary><svg class="ic"><use href="#down"/></svg>My child lost a first tooth months ago. Too late?</summary><p>There are nineteen more. The book is about the first, but it's read for all of them.</p></details>
+    <details class="rv"><summary><svg class="ic"><use href="#down"/></svg>Is there dental advice in it?</summary><p>One gentle checkup and one line about looking after your teeth. For anything about your own child's teeth, ask your dentist.</p></details>
+  </div>
+</section>
+</main>
+
+<!-- SCENE 16: closing -->
+<footer class="scene closing" style="--prev:var(--parch)">
+  <img class="bg" src="img/closing-window.jpg" loading="lazy" alt="Maple Street at night with one window lit">
+  <div class="shade" style="background:linear-gradient(rgba(8,16,40,.35),rgba(8,16,40,.95) 70%)"></div>
+  <div class="stars" data-n="30" data-top="45"></div>
+  <div class="in">
+    <div class="split">
+      <h2 class="script h1 gold rv">Until then… keep wiggling.</h2>
+      <form class="parch signup rv pop" style="--d:.2s;max-width:420px" data-signup>
+        <label for="foot-email">Be first to know</label>
+        <input id="foot-email" type="email" required placeholder="you@example.com" autocomplete="email">
+        <button class="btn teal" type="submit">Sign me up</button>
+        <small>For grown-ups. Unsubscribe in one click.</small>
+        <span class="form-msg" role="status"></span>
+      </form>
+    </div>
+    <div class="foot-links">
+      <div><strong>The book</strong><a href="#inside">Look inside</a><a href="#leora">Meet them</a><a href="#traditions">Traditions</a></div>
+      <div><strong>For grown-ups</strong><a href="letter.html">The letter</a><a href="#chart">Tooth chart</a><a href="#readers">First Readers</a></div>
+      <div><strong>For practices</strong><a href="for-dentists.html">For dentists</a><a href="for-dentists.html#edition">Practice Edition</a></div>
+      <div><strong>Follow</strong><a href="#">Pinterest</a><a href="#">Instagram</a><a href="#">Facebook</a></div>
+    </div>
+    <p class="legal">Illustrations made with AI, directed and checked by the author. Written for grown-up helpers of the Tooth Fairy. Not dental advice. © Dan Flatt, 2026.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
